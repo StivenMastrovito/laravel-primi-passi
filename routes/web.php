@@ -7,7 +7,9 @@ Route::get('/', function () {
 })->name('home');
 
 Route::get('/products', function () {
-    return view('products');
+    $products = ['iphone', 'samsung', 'xiaomi'];
+
+    return view('products', compact('products'));
 })->name('products');
 
 Route::get('/info', function () {

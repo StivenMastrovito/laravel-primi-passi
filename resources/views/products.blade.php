@@ -17,5 +17,12 @@
     </nav>
 </header>
 <h1>PRODOTTI</h1>
+<?php
+foreach($products as $product){
+?>
+<h2><?php echo $product ?></h2>
+<br>
+<?php
+}?>
 </body>
 </html>
